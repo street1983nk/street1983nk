@@ -41,6 +41,20 @@ curl https://infranode.dev/api/v1/cities/koeln/weather
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
+## AI & Agents
+
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-5A31F4?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-8B5CF6?style=for-the-badge)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-0EA5E9?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6366F1?style=for-the-badge)
+![PydanticAI](https://img.shields.io/badge/PydanticAI-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![LLM Evals](https://img.shields.io/badge/LLM_Evals-16A34A?style=for-the-badge)
+
 <!--
 =====================================================================
 PLATZHALTER: erst aktivieren, wenn die Firma gegruendet ist.
