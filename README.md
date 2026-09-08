@@ -3,7 +3,7 @@
 **Independent developer in Hamburg, building open-data and Nextcloud infrastructure.**
 
 - I run [InfraNode](https://infranode.dev): a free, keyless open-data REST API and MCP server covering 84+ German cities
-- I build Nextcloud apps: [MCP Connector](https://apps.nextcloud.com/apps/mcp_connector) (in the App Store) and Findling, a zero-config full text search (in development)
+- I build Nextcloud apps: [Findling](https://apps.nextcloud.com/apps/findling), zero-config full text, OCR and semantic search, and the [MCP Connector](https://apps.nextcloud.com/apps/mcp_connector), both in the App Store; together they form the retrieval layer for your own RAG
 - I care about clean licensing: every InfraNode response carries per-record license and attribution
 - How to reach me: [admin@infranode.dev](mailto:admin@infranode.dev)
 
@@ -20,7 +20,7 @@
 | [InfraNode](https://github.com/street1983nk/infranode) | Free, keyless open-data REST API + MCP server for 84+ German cities: weather, air quality, transit with realtime departures, traffic, electricity prices, land values, parking, charging, water levels, rooftop solar and more. Apache-2.0. |
 | [InfraNode MCP](https://mcp.infranode.dev) | Remote MCP server with 12 read-only tools over 64 data kinds, ready for Claude, Cursor and other AI agents. No key, no account. |
 | [Nextcloud MCP Connector](https://github.com/street1983nk/nextcloud-mcp-connector) | Curated MCP server for Nextcloud: files, calendar, notes, deck and contacts as read-first tools. Never deletes, overwrites or re-shares. In the [Nextcloud App Store](https://apps.nextcloud.com/apps/mcp_connector). |
-| [Findling](https://github.com/street1983nk/nextcloud-search) | Zero-config full text search for Nextcloud with OCR for scanned documents. Permission-aware by construction. App Store release planned for late 2026. |
+| [Findling](https://github.com/street1983nk/nextcloud-search) | Zero-config full text, OCR and semantic search for Nextcloud. Permission-aware by construction. In the [Nextcloud App Store](https://apps.nextcloud.com/apps/findling). |
 | [infranode-python](https://github.com/street1983nk/infranode-python) / [infranode-js](https://github.com/street1983nk/infranode-js) | Keyless API clients with LangChain, LlamaIndex and Vercel AI SDK tools. |
 
 ```bash
