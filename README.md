@@ -4,7 +4,7 @@
 
 - I run [InfraNode](https://infranode.dev): a free, keyless open-data REST API and MCP server covering 84+ German cities
 - I build Nextcloud apps: [Findling](https://apps.nextcloud.com/apps/findling), zero-config full text, OCR and semantic search, and the [MCP Connector](https://apps.nextcloud.com/apps/mcp_connector), both in the App Store; together they form the retrieval layer for your own RAG
-- I care about clean licensing: every InfraNode response carries per-record license and attribution
+- I am all about infrastructure 
 - How to reach me: [admin@infranode.dev](mailto:admin@infranode.dev)
 
 ## Socials
